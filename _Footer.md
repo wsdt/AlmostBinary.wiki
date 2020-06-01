@@ -1,2 +1,1 @@
-_© [Riedl Kevin, WSDT](https://www.linkedin.com/in/kevin-riedl-947219158/)_
-[![Donate](https://img.shields.io/badge/Donate-Pay%20me%20a%20coffee-3cf)](https://github.com/wsdt/AlmostBinary/wiki/Donation)
+_© [Riedl Kevin, WSDT](https://www.linkedin.com/in/kevin-riedl-947219158/)_ - [![Donate](https://img.shields.io/badge/Donate-Pay%20me%20a%20coffee-3cf)](https://github.com/wsdt/AlmostBinary/wiki/Donation)
