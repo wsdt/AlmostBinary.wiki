@@ -1,4 +1,5 @@
 # Get Started
+So, let's write our first program!
 
 ## Hello-World
 To give you a better understanding how the compiler works, you'll find a valid Almost-Binary hello-world program and it's corresponding original strings.
