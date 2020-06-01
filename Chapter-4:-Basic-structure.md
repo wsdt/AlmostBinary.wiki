@@ -18,6 +18,8 @@ function Main()
 ## External libraries
 You got to know all available key-words/tokens in [Chapter 1](https://github.com/wsdt/AlmostBinary/wiki/Chapter-1:-Get-Started). To write some useful programs you will need at least some basic functionality like printing a string to the console or waiting for user input. 
 
+Library files have the **.abinl**-file extension and have a translated file name. The system-library for example is called **'011100110111100101110011011101000110010101101101.abinl'**.
+
 The **system**-library contains the most important methods to perform basic actions. Available functions: 
 - **Print("hello world")**: Prints values to the console.
 - **PrintLine("hello world with new line")**: Prints values to the console and adds a new line.
