@@ -11,6 +11,11 @@ A few things to know about me..
 
 If you like my lifestyle or just want to support this project, I would be immensely grateful if you make a small donation or contribute to this project.
 
+## More about me
+- Instagram: [@kevkevin_greenhat](https://instagram.com/kevkevin_greenhat)
+- Facebook: [@kriedl97](https://www.facebook.com/kriedl97)
+- LinkedIn: [@Kevin Riedl](https://www.linkedin.com/in/kevin-riedl-947219158/)
+
 ## How to Donate
 ### Donate in Bitcoin
 <img src="https://github.com/wsdt/AlmostBinary/blob/master/assets/donation/donate_btc.jpg" alt="Donate in Bitcoin" width="300px" />
