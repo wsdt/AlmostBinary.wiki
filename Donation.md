@@ -12,3 +12,10 @@ A few things to know about me..
 If you like my lifestyle or just want to support this project, I would be immensely grateful if you make a small donation or contribute to this project.
 
 ## How to Donate
+### Donate in Bitcoin
+<img src="https://github.com/wsdt/AlmostBinary/blob/master/assets/donation/donate_btc.jpg" alt="Donate in Bitcoin" width="300px" />
+
+### Donate with PayPal
+One of the following should work: 
+- Search for [kevin.riedl.privat@gmail.com](mailto:kevin.riedl.privat@gmail.com)
+- Use the PayPal.me-link: [https://paypal.me/wsdt](https://paypal.me/wsdt)
