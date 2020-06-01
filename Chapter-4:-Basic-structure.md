@@ -37,6 +37,8 @@ import system
 011010010110110101110000011011110111001001110100 011100110111100101110011011101000110010101101101
 ```
 
+***
+
 Above functions need to be translated as well. Please refer to **[Binarify](https://github.com/wsdt/AlmostBinary/wiki/Chapter-2:-Binarify)**. Here a simple example: 
 
 **Original strings**
