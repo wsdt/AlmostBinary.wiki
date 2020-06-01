@@ -1,1 +1,1 @@
-_© [Riedl Kevin, WSDT](https://www.linkedin.com/in/kevin-riedl-947219158/)_ <img alt="Donate Bitcoint" src="https://github.com/wsdt/AlmostBinary/blob/master/assets/donation/donate_btc.jpg" width="200px"/>
+_© [Riedl Kevin, WSDT](https://www.linkedin.com/in/kevin-riedl-947219158/)_ / [![Donate](https://img.shields.io/badge/Donate-Pay%20me%20a%20coffee-3cf)](https://github.com)
