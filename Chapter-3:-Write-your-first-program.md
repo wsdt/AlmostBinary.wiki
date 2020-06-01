@@ -4,7 +4,6 @@
 Separate all tokens (even double quotes, commas, int-literals, identifiers, operators, etc.) via whitespace as the compiler doesn't has delimiters. I decided to design the compiler this way, to avoid introducing too much delimiters like (0000000000000000, ...). 
 
 The compiler ignores newlines and tabs, which basically means you could write something like this (= placing the whole code on the same line, ...): 
-
 ```011010010110110101110000011011110111001001110100 011100110111100101110011011101000110010101101101 0110011001110101011011100110001101110100011010010110111101101110 01001101011000010110100101101110 0010100000101001 01111011 010100000111001001101001011011100111010001001100011010010110111001100101 00101000 00100010 0100100001100101011011000110110001101111001000000101011101101111011100100110110001100100 00100010 00101001 0101001001100101011000010110010001001100011010010110111001100101 0010100000101001 01111101```
 
 As Almost Binary is actually hard enough to write, I would recommend to code with tabs and newlines as you know it from regular programming languages. Thus, I recommend to insert a tab when e.g. opening a new if-block etc. The above program then will actually look like this: 
