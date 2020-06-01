@@ -52,3 +52,9 @@ PrintLine("Hello World")
 ```
 010100000111001001101001011011100111010001001100011010010110111001100101 00101000 00100010  0100100001100101011011000110110001101111001000000101011101101111011100100110110001100100 00100010 00101001
 ```
+
+***
+## Code your first program
+You should be able to write your first program by using **[Binarify](https://github.com/wsdt/AlmostBinary/wiki/Chapter-2:-Binarify)** and referring to the [example-files](https://github.com/wsdt/AlmostBinary/tree/master/examples) including the [original-files](https://github.com/wsdt/AlmostBinary/tree/master/examples/untranslated).
+
+The documentation will be improved continuously.
