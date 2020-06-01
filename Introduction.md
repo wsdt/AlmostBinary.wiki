@@ -16,9 +16,9 @@ I'm sometimes bad at explaining, but here all underlying tokens/key-words:
 6. repeat
 7. return
 8. \+
-9. /-
-10. /*
-11. //
+9. \-
+10. \*
+11. \/
 12. ==
 13. !=
 14. =
