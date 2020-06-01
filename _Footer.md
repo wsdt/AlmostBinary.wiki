@@ -1,1 +1,1 @@
-_© [Riedl Kevin, WSDT](https://www.linkedin.com/in/kevin-riedl-947219158/)_ ![Donate Bitcoin](https://github.com/wsdt/AlmostBinary/blob/master/assets/donation/donate_btc.jpg)
+_© [Riedl Kevin, WSDT](https://www.linkedin.com/in/kevin-riedl-947219158/)_ ![Donate Bitcoin](https://github.com/wsdt/AlmostBinary/blob/master/assets/donation/donate_btc.jpg =250x)
