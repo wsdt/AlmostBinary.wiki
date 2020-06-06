@@ -11,6 +11,9 @@ After installation you can open a new console and start executing compiled .abin
 AlmostBinary_Runtime.exe "./helloworld.wsdt"
 ``` 
 
+
+***
+
 ## AlmostBinary: Compiler
 Like the runtime installation, you just need to download the corresponding file. After the installation you should be able to compile **.abin**-files with the following command. 
 
