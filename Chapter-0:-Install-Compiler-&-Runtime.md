@@ -19,7 +19,7 @@ AlmostBinary_Runtime.exe "./helloworld.wsdt"
 ***
 
 ### Binarify
-For more information refer to the Binarify-section.
+For more information refer to the [Binarify-section](https://github.com/wsdt/AlmostBinary/wiki/Chapter-2:-Binarify).
 
 ```
 AlmostBinary_Binarify.exe  --to-binary "my text, or whatever"
