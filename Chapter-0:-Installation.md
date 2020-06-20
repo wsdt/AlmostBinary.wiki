@@ -24,5 +24,5 @@ For more information refer to the [Binarify-section](https://github.com/wsdt/Alm
 
 ```
 AlmostBinary_Binarify.exe  --to-binary "my text, or whatever"
-AlmostBinary_Binarify.exe --to-string "011010"
+AlmostBinary_Binarify.exe --to-string "0000000000000000000000000000000001001101011000010110100101101110"
 ``` 
