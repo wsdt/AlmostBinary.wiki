@@ -9,13 +9,13 @@ After installation you can open a new console and start your Geek-journey.
 
 ### Compile .abin-files
 ```
-AlmostBinary_Compiler.exe "./helloworld.abin"
+AlmostBinary_Compiler.exe -f "./helloworld.abin"
 ``` 
 ***
 
 ### Execute .wsdt-files
 ```
-AlmostBinary_Runtime.exe "./helloworld.wsdt"
+AlmostBinary_Runtime.exe -f "./helloworld.wsdt"
 ``` 
 ***
 
