@@ -30,7 +30,7 @@ function Main()
 ```
 
 ## Some tips
-Separate all tokens (even double quotes, commas, int-literals, identifiers, operators, etc.) via whitespace as the compiler doesn't has delimiters. I decided to design the compiler this way, to avoid introducing too much boilerplate like (0000000000000000, ...). Nevertheless, some tokens can be used without additional spaces (but I don't recommend it, as it can lead to unexpected behavior). In contrast to that, Int-Literals (~) must **not** contain spaces -> e.g. ~150~
+Separate all tokens (even double quotes, commas, int-literals, identifiers, operators, etc.) via whitespace as the compiler doesn't has delimiters. I decided to design the compiler this way, to avoid introducing too much boilerplate like (0000000000000000, ...). Nevertheless, some tokens can be used without additional spaces (but I don't recommend it, as it can lead to unexpected behavior). In contrast to that, Int-Literals (~) must **not** contain spaces -> e.g. \~150\~
 
 The compiler ignores newlines and tabs, which basically means you could write something like this (= placing the whole code on the same line, ...): 
 
